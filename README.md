@@ -1,5 +1,7 @@
 # PatiTakip - Evcil Hayvan Sağlık & Aşı Pasaportu
 
+**Canlı Demo:** [https://patitakip-uxqw.netlify.app](https://patitakip-uxqw.netlify.app)
+
 ReactJS ve Vite kullanılarak geliştirilmiş, evcil hayvan sahiplerinin aşı tarihlerini, veteriner kontrollerini, kilo ve bakım kayıtlarını yönetmesini sağlayan web uygulamasıdır. Veriler tarayıcıda **LocalStorage** üzerinde kalıcı olarak saklanır.
 
 ## Özellikler
